@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>CÓDÈX_V1 • WhatsApp Bot README</title>
-  <meta name="description" content="README page for CÓDÈX_V1 WhatsApp bot by CŒDĒX TECH" />
+  <title>Secret Bot Organization_V1 • WhatsApp Bot README</title>
+  <meta name="description" content="README page for SECRET BOT ORGANIZATION_V1 WhatsApp bot by CŒDĒX TECH" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -143,11 +143,11 @@
     </section>
 
     <section class="section">
-      <a class="cta" href="https://whatsapp.com/channel/0029VbArWiv0rGiMrdtOv91u" target="_blank" rel="noopener">📢 Join Official Channel</a>
+      <a class="cta" href="https://whatsapp.com/channel/0029Vb7J9zAF1YlPSrPssl14" target="_blank" rel="noopener">📢 Join Official Channel</a>
       <div class="row" style="margin-top:10px;">
-        <a class="btn" href="tel:+233549739247">📞 +233 54 973 9247</a>
-        <a class="btn" href="tel:+233530264438">📞 +233 53 026 4438</a>
-        <a class="btn" href="https://wa.me/233549739247" target="_blank" rel="noopener">💬 WhatsApp Dev</a>
+        <a class="btn" href="tel:263782747847">📞 +263 278 2747 847</a>
+        <a class="btn" href="tel 263782747847">📞 +263 78 274 7847</a>
+        <a class="btn" href="https://wa.me/263782747847" target="_blank" rel="noopener">💬 WhatsApp Dev</a>
       </div>
     </section>
 
@@ -175,8 +175,8 @@
       <div class="card">
         <h2>🚀 Quick Start</h2>
         <div class="code"><pre><code># 1) Clone repository
-git clone https://github.com/YourUsername/CODEX_V1.git
-cd CODEX_V1
+git clone https://github.com/YourUsername/SECRET BOT ORGANIZATION.git
+cd SECRET BOT ORGANIZATION 
 
 # 2) Install dependencies
 npm install
@@ -194,11 +194,11 @@ npm start
         <h2>🛠️ Configuration</h2>
         <p>Create a <span class="mono">.env</span> file in the project root to set tokens and options:</p>
         <div class="code"><pre><code># .env (example)
-OWNER_NUMBER=23354979247
-BOT_NAME=CÓDÈX_V1
+OWNER_NUMBER=263782747847
+BOT_NAME=SECRET BOT ORGANIZATION_V1
 PREFIX=!
 ANTISPAM=true
-CHANNEL_URL=https://whatsapp.com/channel/0029VbArWiv0rGiMrdtOv91u
+CHANNEL_https://whatsapp.com/channel/0029Vb7J9zAF1YlPSrPssl14
 </code></pre></div>
       </div>
 
@@ -216,8 +216,8 @@ CHANNEL_URL=https://whatsapp.com/channel/0029VbArWiv0rGiMrdtOv91u
       <div class="card">
         <h2>👨‍💻 Developer</h2>
         <p><strong>CŒDĒX TECH</strong></p>
-        <p>Contact: <a href="tel:+23354979247">+233 54 979 247</a> &middot; <a href="tel:+233530264438">+233 53 026 4438</a></p>
-        <p>Channel: <a href="https://whatsapp.com/channel/0029VbArWiv0rGiMrdtOv91u" target="_blank" rel="noopener">Official WhatsApp Channel</a></p>
+        <p>Contact: <a href="tel:+263782747847">+263782747847</a> &middot; <a href="tel:+263782747847">+263782747847</a></p>
+        <p>Channel: <a href="https://whatsapp.com/channel/0029Vb7J9zAF1YlPSrPssl14" target="_blank" rel="noopener">Official WhatsApp Channel</a></p>
       </div>
 
       <div class="card" style="grid-column: 1 / -1;">
