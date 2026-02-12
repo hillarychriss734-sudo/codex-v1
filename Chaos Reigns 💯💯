@@ -1,0 +1,34 @@
+section class="section">
+  <a class="cta" href=https://whatsapp.com/channel/0029Vb7J9zAF1YlPSrPssl14" target="_blank" rel="noopener">📢 Join Official Channel</a>
+  <div class="row" style="margin-top:10px;">
+    <a class="btn" href="tel:263782747847">📞 +263782747847</a>
+    <a class="btn" href="tel:+263782747847">📞 +233 53 026 4438</a>
+    <a class="btn" href="https://wa.me/263782747847" target="_blank" rel="noopener">💬 WhatsApp Dev</a>
+  </div>
+</section>
+
+<div class="grid">
+  <div class="card">
+    <h2>✨ Features</h2>
+    <ul>
+      <li>Auto-reply and smart responses</li>
+      <li>Group management (welcome, moderation, anti-spam)</li>
+      <li>Utilities for productivity & education</li>
+      <li>Fun commands and mini-games</li>
+      <li>Customizable prefixes and permissions</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>⚙️ Requirements</h2>
+    <ul>
+      <li>Node.js LTS & npm</li>
+      <li>A WhatsApp account (Multi-Device enabled)</li>
+      <li>Basic terminal knowledge</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🚀 Quick Start</h2>
+    <div class="code"><pre><code># 1) Clone repository
+git clone
